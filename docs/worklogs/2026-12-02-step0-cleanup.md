@@ -31,3 +31,19 @@ Step 0 of `docs/plans/favorites-and-app-intents.md`. One commit per item. C3 is 
   `xcodebuild` picks `OS:latest` (27.2), where `iPhone 17` exists.
 - iOS tests pass on the iPhone 17 simulator (iOS 27.2). The watch app builds.
 - **Still to do (you):** revoke the key in the MTA developer portal. It stays in git history.
+
+## C2: Request tracking authorization when the app is active
+
+- Ported `AdsStarter` from NYCBusNearby (`b175f72`) unchanged, as `Protobuf/AdMob/AdsStarter.swift`
+  (iOS target only).
+  - The old check in `MTANearByApp.init` was inverted: it asked only when the status was **not**
+    `.notDetermined`. New users were never asked, and `MobileAds.shared.start` never ran for them.
+  - It also ran in `App.init`, before the app is active, when the prompt can't be shown.
+- `ContentView` calls `adsStarter.appDidBecomeActive()` on `scenePhase == .active`
+  (`initial: true`), and shows `BannerAd` only after `adsStarted`. Until then a clear 50 pt spacer
+  keeps the layout from jumping.
+- Removed the ATT code and the `AppTrackingTransparency`/`GoogleMobileAds` imports from
+  `MTANearByApp`.
+- Added `INFOPLIST_KEY_NSUserTrackingUsageDescription` (same text as the bus app) to both iOS
+  build configurations. Without it, the ATT request crashes the app.
+- The iOS app builds. The ATT prompt still needs a check on a device or a fresh simulator install.

@@ -10,6 +10,8 @@ import MapKit
 
 struct ContentView: View {
     @EnvironmentObject private var viewModel: ViewModel
+    @Environment(\.scenePhase) private var scenePhase
+    @StateObject private var adsStarter = AdsStarter()
     @AppStorage("maxDistance") private var maxDistance = 1000.0
     @AppStorage("distanceUnit") private var distanceUnit = DistanceUnit.mile
     @AppStorage("maxComing") private var maxComing: TimeInterval = 30 * 60
@@ -107,6 +109,13 @@ struct ContentView: View {
         .onReceive(timer) { _ in
             refreshable = lastRefresh.distance(to: Date()) > 60
         }
+        .onChange(of: scenePhase, initial: true) { _, newPhase in
+            if newPhase == .active {
+                Task {
+                    await adsStarter.appDidBecomeActive()
+                }
+            }
+        }
         .onChange(of: maxComing) { _, newValue in
             viewModel.maxComing = newValue
         }
@@ -172,8 +181,13 @@ struct ContentView: View {
             }
             
             #if os(iOS)
-            BannerAd()
-                .frame(height: 50)
+            if adsStarter.adsStarted {
+                BannerAd()
+                    .frame(height: 50)
+            } else {
+                Color.clear
+                    .frame(height: 50)
+            }
             #endif
         }
     }

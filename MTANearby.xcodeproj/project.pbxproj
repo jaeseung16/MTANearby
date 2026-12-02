@@ -10,6 +10,7 @@
 		905385FB293C0D70000750EA /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 905385FA293C0D70000750EA /* GoogleMobileAds */; };
 		905385FD293C0EED000750EA /* BannerAdViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905385FC293C0EED000750EA /* BannerAdViewController.swift */; };
 		905385FF293C0EF5000750EA /* BannerAd.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905385FE293C0EF5000750EA /* BannerAd.swift */; };
+		A1D5C0012EB0000100A7F001 /* AdsStarter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D5C0022EB0000100A7F001 /* AdsStarter.swift */; };
 		9059965728F37F5A006FD733 /* MTAStopTimeUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9059965628F37F5A006FD733 /* MTAStopTimeUpdate.swift */; };
 		9059965928F37F6A006FD733 /* MTATripUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9059965828F37F6A006FD733 /* MTATripUpdate.swift */; };
 		905AD685293176A8006110E2 /* MTAFeedDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905AD684293176A8006110E2 /* MTAFeedDownloader.swift */; };
@@ -121,6 +122,7 @@
 		9006A364296EE8C200303A4B /* WatchMTANearby-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "WatchMTANearby-Watch-App-Info.plist"; sourceTree = SOURCE_ROOT; };
 		905385FC293C0EED000750EA /* BannerAdViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BannerAdViewController.swift; sourceTree = "<group>"; };
 		905385FE293C0EF5000750EA /* BannerAd.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BannerAd.swift; sourceTree = "<group>"; };
+		A1D5C0022EB0000100A7F001 /* AdsStarter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsStarter.swift; sourceTree = "<group>"; };
 		9059965628F37F5A006FD733 /* MTAStopTimeUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAStopTimeUpdate.swift; sourceTree = "<group>"; };
 		9059965828F37F6A006FD733 /* MTATripUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTATripUpdate.swift; sourceTree = "<group>"; };
 		905AD684293176A8006110E2 /* MTAFeedDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAFeedDownloader.swift; sourceTree = "<group>"; };
@@ -206,6 +208,7 @@
 			children = (
 				905385FE293C0EF5000750EA /* BannerAd.swift */,
 				905385FC293C0EED000750EA /* BannerAdViewController.swift */,
+				A1D5C0022EB0000100A7F001 /* AdsStarter.swift */,
 			);
 			path = AdMob;
 			sourceTree = "<group>";
@@ -580,6 +583,7 @@
 				908CB9EB28FE0964007D163F /* MTATrain.swift in Sources */,
 				90A983B328CFD71B0046A19B /* MTANearByApp.swift in Sources */,
 				905385FD293C0EED000750EA /* BannerAdViewController.swift in Sources */,
+				A1D5C0012EB0000100A7F001 /* AdsStarter.swift in Sources */,
 				908EC76128E255E10020CC92 /* MTAStop.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -849,6 +853,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "NYC Subway Near Me";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to provide train schedule at the nearby stations";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data is used to show you more relevant ads, which keep this app free.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -885,6 +890,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "NYC Subway Near Me";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to provide train schedule at the nearby stations";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your data is used to show you more relevant ads, which keep this app free.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
