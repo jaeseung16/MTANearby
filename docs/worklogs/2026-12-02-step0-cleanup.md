@@ -11,3 +11,23 @@ Step 0 of `docs/plans/favorites-and-app-intents.md`. One commit per item. C3 is 
 - Nothing reads `parentStation` today, but Step 1 (station → routes) and Step 2 (favorites) will.
 - `ViewModel.read(from:type:)` now sets `delimiters.row = .standard` (`\n` or `\r\n`).
 - Separate commit, before C1, so the new test passes at every commit.
+
+## C1: Remove the unused API key, the REST code, and the ATS exception
+
+- Deleted `Model/Helper/MTAFeedConstant.swift`. Nothing used it: the hard-coded MTA API key,
+  `httpHeaderForApiKey`, the HTTP constants, and `restUrlString` (the old EC2 relay server).
+- Deleted `Model/REST/` (7 files) and the `init(from: RestDirection)` /
+  `init(from: RestVehicleStatus)` initializers in `MTADirection` and `MTAVehicleStatus`.
+  Removed their entries from the pbxproj (iOS, watch, and test targets).
+- Removed the `NSAppTransportSecurity` exception for `*.amazonaws.com` from
+  `MTANearby-Info.plist` and `WatchMTANearby-Watch-App-Info.plist`.
+- The old test decoded `RestResponseWrapper`. Replaced it with `testBundledStopsDecode` and
+  `testBundledRoutesDecode` (`@testable import MTANearby`): 499 stations, two platforms each,
+  each platform's ID is its parent ID plus `N`/`S`.
+- The test target's deployment target was iOS 16.2, which can't import the iOS 26 app module.
+  Raised it to 26.0.
+- `CLAUDE.md`: updated the test section and removed the REST notes. Also reverted my C3 change of
+  the test simulator to `iPhone 17 Pro`: `iPhone 17 Pro` exists only for iOS 26.5, and
+  `xcodebuild` picks `OS:latest` (27.2), where `iPhone 17` exists.
+- iOS tests pass on the iPhone 17 simulator (iOS 27.2). The watch app builds.
+- **Still to do (you):** revoke the key in the MTA developer portal. It stays in git history.

@@ -30,14 +30,6 @@
 		907F0DFD296DDC16005DA23E /* LocationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90720790292ED615002DA887 /* LocationHelper.swift */; };
 		907F0DFE296DDC19005DA23E /* MTAFeedDownloadError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908A06AD2960F8620040F3E2 /* MTAFeedDownloadError.swift */; };
 		907F0DFF296DDC1B005DA23E /* MTAFeedDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905AD684293176A8006110E2 /* MTAFeedDownloader.swift */; };
-		907F0E01296DDC20005DA23E /* MTAFeedConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908A06B12960FA7B0040F3E2 /* MTAFeedConstant.swift */; };
-		907F0E02296DDC25005DA23E /* RestResponseWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080542F295A2830001AB1A1 /* RestResponseWrapper.swift */; };
-		907F0E03296DDC28005DA23E /* RestVehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805431295A2872001AB1A1 /* RestVehicle.swift */; };
-		907F0E04296DDC2B005DA23E /* RestVehicleStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805433295A2896001AB1A1 /* RestVehicleStatus.swift */; };
-		907F0E05296DDC2D005DA23E /* RestDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805435295A28BD001AB1A1 /* RestDirection.swift */; };
-		907F0E06296DDC2F005DA23E /* RestTrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805437295A28D4001AB1A1 /* RestTrip.swift */; };
-		907F0E07296DDC32005DA23E /* RestTripUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805439295A2904001AB1A1 /* RestTripUpdate.swift */; };
-		907F0E08296DDC34005DA23E /* RestStopTimeUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080543B295A2922001AB1A1 /* RestStopTimeUpdate.swift */; };
 		907F0E09296DDC36005DA23E /* MTAAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487928EB9EDE00DE7863 /* MTAAlert.swift */; };
 		907F0E0A296DDC38005DA23E /* MTADirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A4BEF028EE424600B210F8 /* MTADirection.swift */; };
 		907F0E0B296DDC3B005DA23E /* MTAFeedMessageType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487328EB96A500DE7863 /* MTAFeedMessageType.swift */; };
@@ -61,20 +53,6 @@
 		907F0E29296E0C46005DA23E /* WatchTrainsAtStopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907F0E28296E0C46005DA23E /* WatchTrainsAtStopView.swift */; };
 		907F0E2B296E123D005DA23E /* WatchRouteLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907F0E2A296E123D005DA23E /* WatchRouteLabel.swift */; };
 		907F0E2C296E1E5E005DA23E /* WatchMTANearby Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 907F0DEA296DD8B6005DA23E /* WatchMTANearby Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		90805430295A2830001AB1A1 /* RestResponseWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080542F295A2830001AB1A1 /* RestResponseWrapper.swift */; };
-		90805432295A2872001AB1A1 /* RestVehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805431295A2872001AB1A1 /* RestVehicle.swift */; };
-		90805434295A2896001AB1A1 /* RestVehicleStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805433295A2896001AB1A1 /* RestVehicleStatus.swift */; };
-		90805436295A28BD001AB1A1 /* RestDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805435295A28BD001AB1A1 /* RestDirection.swift */; };
-		90805438295A28D4001AB1A1 /* RestTrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805437295A28D4001AB1A1 /* RestTrip.swift */; };
-		9080543A295A2904001AB1A1 /* RestTripUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805439295A2904001AB1A1 /* RestTripUpdate.swift */; };
-		9080543C295A2922001AB1A1 /* RestStopTimeUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080543B295A2922001AB1A1 /* RestStopTimeUpdate.swift */; };
-		9080543D295A57A6001AB1A1 /* RestResponseWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080542F295A2830001AB1A1 /* RestResponseWrapper.swift */; };
-		9080543E295A581D001AB1A1 /* RestVehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805431295A2872001AB1A1 /* RestVehicle.swift */; };
-		9080543F295A5821001AB1A1 /* RestTrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805437295A28D4001AB1A1 /* RestTrip.swift */; };
-		90805440295A5825001AB1A1 /* RestDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805435295A28BD001AB1A1 /* RestDirection.swift */; };
-		90805441295A5827001AB1A1 /* RestStopTimeUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9080543B295A2922001AB1A1 /* RestStopTimeUpdate.swift */; };
-		90805442295A582A001AB1A1 /* RestTripUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805439295A2904001AB1A1 /* RestTripUpdate.swift */; };
-		90805443295A582F001AB1A1 /* RestVehicleStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90805433295A2896001AB1A1 /* RestVehicleStatus.swift */; };
 		9085487128EB902200DE7863 /* MTASubwayFeedURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487028EB902200DE7863 /* MTASubwayFeedURL.swift */; };
 		9085487428EB96A500DE7863 /* MTAFeedMessageType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487328EB96A500DE7863 /* MTAFeedMessageType.swift */; };
 		9085487628EB9CC500DE7863 /* routes.txt in Resources */ = {isa = PBXBuildFile; fileRef = 9085487528EB9CC500DE7863 /* routes.txt */; };
@@ -82,7 +60,6 @@
 		9085487A28EB9EDE00DE7863 /* MTAAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487928EB9EDE00DE7863 /* MTAAlert.swift */; };
 		9085487C28EB9F4300DE7863 /* MTATrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9085487B28EB9F4300DE7863 /* MTATrip.swift */; };
 		908A06AE2960F8620040F3E2 /* MTAFeedDownloadError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908A06AD2960F8620040F3E2 /* MTAFeedDownloadError.swift */; };
-		908A06B22960FA7B0040F3E2 /* MTAFeedConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908A06B12960FA7B0040F3E2 /* MTAFeedConstant.swift */; };
 		908B1AA228FB6AC5008ACF21 /* TripUpdatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908B1AA128FB6AC5008ACF21 /* TripUpdatesView.swift */; };
 		908CB9EB28FE0964007D163F /* MTATrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908CB9EA28FE0964007D163F /* MTATrain.swift */; };
 		908CB9ED28FE1084007D163F /* TrainsAtStopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908CB9EC28FE1084007D163F /* TrainsAtStopView.swift */; };
@@ -164,13 +141,6 @@
 		907F0E26296E066A005DA23E /* ArrivalTimeSettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrivalTimeSettingView.swift; sourceTree = "<group>"; };
 		907F0E28296E0C46005DA23E /* WatchTrainsAtStopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTrainsAtStopView.swift; sourceTree = "<group>"; };
 		907F0E2A296E123D005DA23E /* WatchRouteLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRouteLabel.swift; sourceTree = "<group>"; };
-		9080542F295A2830001AB1A1 /* RestResponseWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestResponseWrapper.swift; sourceTree = "<group>"; };
-		90805431295A2872001AB1A1 /* RestVehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestVehicle.swift; sourceTree = "<group>"; };
-		90805433295A2896001AB1A1 /* RestVehicleStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestVehicleStatus.swift; sourceTree = "<group>"; };
-		90805435295A28BD001AB1A1 /* RestDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestDirection.swift; sourceTree = "<group>"; };
-		90805437295A28D4001AB1A1 /* RestTrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTrip.swift; sourceTree = "<group>"; };
-		90805439295A2904001AB1A1 /* RestTripUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTripUpdate.swift; sourceTree = "<group>"; };
-		9080543B295A2922001AB1A1 /* RestStopTimeUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestStopTimeUpdate.swift; sourceTree = "<group>"; };
 		9085487028EB902200DE7863 /* MTASubwayFeedURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTASubwayFeedURL.swift; sourceTree = "<group>"; };
 		9085487328EB96A500DE7863 /* MTAFeedMessageType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAFeedMessageType.swift; sourceTree = "<group>"; };
 		9085487528EB9CC500DE7863 /* routes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = routes.txt; sourceTree = "<group>"; };
@@ -178,7 +148,6 @@
 		9085487928EB9EDE00DE7863 /* MTAAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAAlert.swift; sourceTree = "<group>"; };
 		9085487B28EB9F4300DE7863 /* MTATrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTATrip.swift; sourceTree = "<group>"; };
 		908A06AD2960F8620040F3E2 /* MTAFeedDownloadError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAFeedDownloadError.swift; sourceTree = "<group>"; };
-		908A06B12960FA7B0040F3E2 /* MTAFeedConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTAFeedConstant.swift; sourceTree = "<group>"; };
 		908B1AA128FB6AC5008ACF21 /* TripUpdatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripUpdatesView.swift; sourceTree = "<group>"; };
 		908CB9EA28FE0964007D163F /* MTATrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MTATrain.swift; sourceTree = "<group>"; };
 		908CB9EC28FE1084007D163F /* TrainsAtStopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainsAtStopView.swift; sourceTree = "<group>"; };
@@ -280,25 +249,10 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		9080542E295A281A001AB1A1 /* REST */ = {
-			isa = PBXGroup;
-			children = (
-				9080542F295A2830001AB1A1 /* RestResponseWrapper.swift */,
-				90805431295A2872001AB1A1 /* RestVehicle.swift */,
-				90805433295A2896001AB1A1 /* RestVehicleStatus.swift */,
-				90805435295A28BD001AB1A1 /* RestDirection.swift */,
-				90805437295A28D4001AB1A1 /* RestTrip.swift */,
-				90805439295A2904001AB1A1 /* RestTripUpdate.swift */,
-				9080543B295A2922001AB1A1 /* RestStopTimeUpdate.swift */,
-			);
-			path = REST;
-			sourceTree = "<group>";
-		};
 		9085487228EB967E00DE7863 /* Model */ = {
 			isa = PBXGroup;
 			children = (
 				908A06AC2960F70F0040F3E2 /* Helper */,
-				9080542E295A281A001AB1A1 /* REST */,
 				9085487928EB9EDE00DE7863 /* MTAAlert.swift */,
 				90A4BEF028EE424600B210F8 /* MTADirection.swift */,
 				9085487328EB96A500DE7863 /* MTAFeedMessageType.swift */,
@@ -325,7 +279,6 @@
 				90720790292ED615002DA887 /* LocationHelper.swift */,
 				908A06AD2960F8620040F3E2 /* MTAFeedDownloadError.swift */,
 				905AD684293176A8006110E2 /* MTAFeedDownloader.swift */,
-				908A06B12960FA7B0040F3E2 /* MTAFeedConstant.swift */,
 			);
 			path = Helper;
 			sourceTree = "<group>";
@@ -553,14 +506,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9080543D295A57A6001AB1A1 /* RestResponseWrapper.swift in Sources */,
-				90805442295A582A001AB1A1 /* RestTripUpdate.swift in Sources */,
-				9080543E295A581D001AB1A1 /* RestVehicle.swift in Sources */,
-				9080543F295A5821001AB1A1 /* RestTrip.swift in Sources */,
-				90805443295A582F001AB1A1 /* RestVehicleStatus.swift in Sources */,
 				9079EECC2959057800F8F6FE /* MTANearbyTests.swift in Sources */,
-				90805440295A5825001AB1A1 /* RestDirection.swift in Sources */,
-				90805441295A5827001AB1A1 /* RestStopTimeUpdate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -570,12 +516,8 @@
 			files = (
 				907F0E0E296DDC46005DA23E /* MTAStop.swift in Sources */,
 				90CFFFDD2E89A1580071993F /* nyct-subway.pb.swift in Sources */,
-				907F0E06296DDC2F005DA23E /* RestTrip.swift in Sources */,
 				907F0E27296E066A005DA23E /* ArrivalTimeSettingView.swift in Sources */,
-				907F0E07296DDC32005DA23E /* RestTripUpdate.swift in Sources */,
-				907F0E02296DDC25005DA23E /* RestResponseWrapper.swift in Sources */,
 				907F0DFC296DDC09005DA23E /* DistanceUnit.swift in Sources */,
-				907F0E05296DDC2D005DA23E /* RestDirection.swift in Sources */,
 				907F0E13296DDC54005DA23E /* MTATripUpdate.swift in Sources */,
 				907F0E29296E0C46005DA23E /* WatchTrainsAtStopView.swift in Sources */,
 				907F0DEF296DD8B6005DA23E /* ContentView.swift in Sources */,
@@ -586,14 +528,11 @@
 				907F0DFE296DDC19005DA23E /* MTAFeedDownloadError.swift in Sources */,
 				90CFFFD92E89A13A0071993F /* gtfs-realtime.pb.swift in Sources */,
 				907F0E17296DDC5D005DA23E /* MTAFeedWrapper.swift in Sources */,
-				907F0E08296DDC34005DA23E /* RestStopTimeUpdate.swift in Sources */,
 				907F0DED296DD8B6005DA23E /* WatchMTANearbyApp.swift in Sources */,
 				907F0E0F296DDC4A005DA23E /* MTAStopTimeUpdate.swift in Sources */,
-				907F0E01296DDC20005DA23E /* MTAFeedConstant.swift in Sources */,
 				907F0E14296DDC57005DA23E /* MTAVehicle.swift in Sources */,
 				907F0E25296E014E005DA23E /* DistanceSettingView.swift in Sources */,
 				907F0E16296DDC5B005DA23E /* MTATrain.swift in Sources */,
-				907F0E04296DDC2B005DA23E /* RestVehicleStatus.swift in Sources */,
 				907F0DFF296DDC1B005DA23E /* MTAFeedDownloader.swift in Sources */,
 				907F0E2B296E123D005DA23E /* WatchRouteLabel.swift in Sources */,
 				907F0E0A296DDC38005DA23E /* MTADirection.swift in Sources */,
@@ -602,7 +541,6 @@
 				907F0DFD296DDC16005DA23E /* LocationHelper.swift in Sources */,
 				907F0E10296DDC4C005DA23E /* MTASubwayFeedURL.swift in Sources */,
 				907F0E12296DDC51005DA23E /* MTATripReplacementPeriod.swift in Sources */,
-				907F0E03296DDC28005DA23E /* RestVehicle.swift in Sources */,
 				907F0E09296DDC36005DA23E /* MTAAlert.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -614,27 +552,21 @@
 				90CFFFDC2E89A1580071993F /* nyct-subway.pb.swift in Sources */,
 				9085487428EB96A500DE7863 /* MTAFeedMessageType.swift in Sources */,
 				9059965728F37F5A006FD733 /* MTAStopTimeUpdate.swift in Sources */,
-				90805430295A2830001AB1A1 /* RestResponseWrapper.swift in Sources */,
 				90CFFFDA2E89A13A0071993F /* gtfs-realtime.pb.swift in Sources */,
 				906B5EE92935287B00B820A6 /* DistanceUnit.swift in Sources */,
 				908CB9ED28FE1084007D163F /* TrainsAtStopView.swift in Sources */,
 				9059965928F37F6A006FD733 /* MTATripUpdate.swift in Sources */,
 				9085487C28EB9F4300DE7863 /* MTATrip.swift in Sources */,
 				9085487128EB902200DE7863 /* MTASubwayFeedURL.swift in Sources */,
-				90805434295A2896001AB1A1 /* RestVehicleStatus.swift in Sources */,
 				908A06AE2960F8620040F3E2 /* MTAFeedDownloadError.swift in Sources */,
 				90A46B6728F228F500DED050 /* MTAVehicle.swift in Sources */,
-				90805438295A28D4001AB1A1 /* RestTrip.swift in Sources */,
-				9080543C295A2922001AB1A1 /* RestStopTimeUpdate.swift in Sources */,
 				90A983B528CFD71B0046A19B /* ContentView.swift in Sources */,
-				90805432295A2872001AB1A1 /* RestVehicle.swift in Sources */,
 				90A46B6928F229CA00DED050 /* MTAVehicleStatus.swift in Sources */,
 				909B162028FA1C7A002D8A33 /* VehiclesAtStopView.swift in Sources */,
 				906B5EEB29353A9E00B820A6 /* SettingsView.swift in Sources */,
 				909F55F728F4D89600BEC9B9 /* StopsView.swift in Sources */,
 				90783D8A296CC3960038A25B /* RouteLabel.swift in Sources */,
 				909F55F328F4B2F900BEC9B9 /* MTATripReplacementPeriod.swift in Sources */,
-				90805436295A28BD001AB1A1 /* RestDirection.swift in Sources */,
 				905385FF293C0EF5000750EA /* BannerAd.swift in Sources */,
 				905AD685293176A8006110E2 /* MTAFeedDownloader.swift in Sources */,
 				9085487A28EB9EDE00DE7863 /* MTAAlert.swift in Sources */,
@@ -644,12 +576,10 @@
 				90672E4328CFE0FF00B4BF74 /* ViewModel.swift in Sources */,
 				905AD68729317EE7006110E2 /* MTAFeedWrapper.swift in Sources */,
 				909F55F528F4D02500BEC9B9 /* MTARouteId.swift in Sources */,
-				908A06B22960FA7B0040F3E2 /* MTAFeedConstant.swift in Sources */,
 				90720791292ED615002DA887 /* LocationHelper.swift in Sources */,
 				908CB9EB28FE0964007D163F /* MTATrain.swift in Sources */,
 				90A983B328CFD71B0046A19B /* MTANearByApp.swift in Sources */,
 				905385FD293C0EED000750EA /* BannerAdViewController.swift in Sources */,
-				9080543A295A2904001AB1A1 /* RestTripUpdate.swift in Sources */,
 				908EC76128E255E10020CC92 /* MTAStop.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -679,7 +609,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = RWVTTVMWBE;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.resonance.jlee.MTANearbyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -702,7 +632,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = RWVTTVMWBE;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.resonance.jlee.MTANearbyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";

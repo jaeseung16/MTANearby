@@ -26,19 +26,6 @@ enum MTADirection: String, Codable {
         }
     }
     
-    init(from direction: RestDirection) {
-        switch direction {
-        case .north:
-            self = .north
-        case .south:
-            self = .south
-        case .east:
-            self = .east
-        case .west:
-            self = .west
-        }
-    }
-    
     var systemName: String {
         switch self {
         case .north:
