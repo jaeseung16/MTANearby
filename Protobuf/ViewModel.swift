@@ -30,7 +30,11 @@ class ViewModel: NSObject, ObservableObject {
             return [T]()
         }
         
-        let decoder = CSVDecoder { $0.headerStrategy = .firstLine }
+        let decoder = CSVDecoder {
+            $0.headerStrategy = .firstLine
+            // The GTFS files end rows with CRLF. Without this, the last column keeps a trailing "\r".
+            $0.delimiters.row = .standard
+        }
         
         guard let result = try? decoder.decode([T].self, from: contents) else {
             ViewModel.logger.error("Cannot decode \(stopsURL) to Stop")
