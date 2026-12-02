@@ -81,22 +81,27 @@ class ViewModel: NSObject, ObservableObject {
     var tripUpdatesByTripId = [String: [MTATripUpdate]]()
     var tripUpdatesByStopId = [String: [MTATripUpdate]]()
     
+    /// The download that is running, if any. Callers that arrive during a download wait for it
+    /// instead of starting another one.
+    private var feedDownloadTask: Task<Bool, Never>?
+    
     func getAllData() async -> Bool {
+        if let feedDownloadTask {
+            ViewModel.logger.log("getAllData(): joining the running download")
+            return await feedDownloadTask.value
+        }
+        
         ViewModel.logger.log("getAllData()")
-        if !vehiclesByStopId.isEmpty {
-            vehiclesByStopId.removeAll()
+        let task = Task {
+            await downloadAll()
         }
-        if !tripUpdatesByTripId.isEmpty {
-            tripUpdatesByTripId.removeAll()
-        }
-        if !tripUpdatesByStopId.isEmpty {
-            tripUpdatesByStopId.removeAll()
-        }
-        return await downloadAll2()
+        feedDownloadTask = task
+        let success = await task.value
+        feedDownloadTask = nil
+        return success
     }
     
-    
-    private func downloadAll2() async -> Bool {
+    private func downloadAll() async -> Bool {
         numberOfUpdatedFeed = 0
         
         let wrappers = await withTaskGroup(of: MTAFeedWrapper.self) { group in
@@ -122,22 +127,18 @@ class ViewModel: NSObject, ObservableObject {
             return results
         }
         
+        // Build the new data aside and swap it in at the end, so readers never see it half cleared.
+        var newTripUpdatesByTripId = [String: [MTATripUpdate]]()
+        var newVehiclesByStopId = [String: [MTAVehicle]]()
         for wrapper in wrappers {
-            //ViewModel.logger.log("wrapper.tripUpdatesByTripId.count = \(wrapper.tripUpdatesByTripId.count, privacy: .public)")
-            if !wrapper.tripUpdatesByTripId.isEmpty {
-                wrapper.tripUpdatesByTripId.forEach { key, updates in
-                    self.tripUpdatesByTripId[key] = updates
-                }
-            }
-            //ViewModel.logger.log("wrapper.vehiclesByStopId.count = \(wrapper.vehiclesByStopId.count, privacy: .public)")
-            if !wrapper.vehiclesByStopId.isEmpty {
-                wrapper.vehiclesByStopId.forEach { key, vehicles in
-                    self.vehiclesByStopId[key] = vehicles
-                }
-            }
-            
-            numberOfUpdatedFeed += 1
+            newTripUpdatesByTripId.merge(wrapper.tripUpdatesByTripId) { _, new in new }
+            newVehiclesByStopId.merge(wrapper.vehiclesByStopId) { _, new in new }
         }
+        
+        tripUpdatesByTripId = newTripUpdatesByTripId
+        vehiclesByStopId = newVehiclesByStopId
+        tripUpdatesByStopId = [:]
+        numberOfUpdatedFeed = wrappers.count
         
         ViewModel.logger.log("numberOfUpdatedFeed=\(self.numberOfUpdatedFeed, privacy: .public)")
         return numberOfUpdatedFeed > 0

@@ -47,3 +47,19 @@ Step 0 of `docs/plans/favorites-and-app-intents.md`. One commit per item. C3 is 
 - Added `INFOPLIST_KEY_NSUserTrackingUsageDescription` (same text as the bus app) to both iOS
   build configurations. Without it, the ATT request crashes the app.
 - The iOS app builds. The ATT prompt still needs a check on a device or a fresh simulator install.
+
+## G6: Share a running feed download
+
+- `getAllData()` cleared all three caches and then downloaded. A second call during a download
+  (for example, the Refresh button right after launch) cleared the data under the first one.
+- Now, as in the bus app's `getAllDataAsync()`:
+  - `feedDownloadTask: Task<Bool, Never>?` holds the running download. A second caller awaits its
+    result instead of starting another download.
+  - `downloadAll()` (renamed from `downloadAll2()`) merges the feeds into new dictionaries and
+    assigns them once, after all feeds finish. Readers never see half-cleared data.
+  - `numberOfUpdatedFeed` is set once at the end, not once per feed. The iOS and watch
+    `ContentView`s only check it for `== MTASubwayFeedURL.allCases.count` and then refresh the
+    list, so they behave the same, with fewer list rebuilds.
+- Not changed (it's the plan's "reliable refresh" work): a failed feed still counts as updated,
+  its old data is dropped, and there's no `lastDownloadedAt` or refresh on activation yet.
+- iOS tests pass (iPhone 17, iOS 27.2). The watch app builds.
